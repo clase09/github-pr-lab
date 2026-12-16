@@ -4,5 +4,7 @@ jobs:
   comprobar:
     runs-on: ubuntu-latest
     steps:
-      - name: Saludar desde Actions
-        run: echo "La automatización funciona"
+      - name: Usar secreto de laboratorio
+        env:
+          CLAVE_DEMO: ${{ secrets.CLAVE_DEMO }}
+        run: echo "Clave recibida $CLAVE_DEMO"
