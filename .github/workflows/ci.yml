@@ -7,4 +7,4 @@ jobs:
       - name: Usar secreto de laboratorio
         env:
           CLAVE_DEMO: ${{ secrets.CLAVE_DEMO }}
-        run: echo "Clave recibida $CLAVE_DEMO"
+        run: echo : "Clave recibida $CLAVE_DEMO"
