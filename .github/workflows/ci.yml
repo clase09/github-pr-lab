@@ -1,0 +1,8 @@
+name: Laboratorio PR
+on: pull_request
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Saludar desde Actions
+        run: echo "La automatización funciona"
